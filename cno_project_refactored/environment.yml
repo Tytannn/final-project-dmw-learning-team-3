@@ -1,0 +1,16 @@
+name: cno-forecasting
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - beautifulsoup4
+  - matplotlib
+  - numpy
+  - pandas
+  - requests
+  - scikit-learn
+  - xgboost
+  - pip:
+      - -e .

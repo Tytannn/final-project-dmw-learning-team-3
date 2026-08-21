@@ -1,0 +1,11 @@
+[project]
+name = "cno-forecasting"
+version = "0.1.0"
+description = "Refactored CNO forecasting notebook package"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
